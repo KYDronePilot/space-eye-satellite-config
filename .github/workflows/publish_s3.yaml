@@ -2,23 +2,28 @@ name: Publish configs to S3
 
 on:
   push:
+    branches: [master]
     paths:
       - "config_dist/**"
+  # Lets the publish be run by hand. With nothing changed it uploads nothing,
+  # which makes it a safe check that the runner and the credentials still work
+  workflow_dispatch:
 
 jobs:
   publish-s3:
 
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
 
-      - uses: jakejarvis/s3-sync-action@v0.5.1
-        with:
-          args: --acl public-read --follow-symlinks --delete
+      # The AWS CLI comes with the runner
+      - name: Sync configs to S3
+        run: >-
+          aws s3 sync config_dist "s3://${AWS_S3_BUCKET}"
+          --acl public-read --follow-symlinks --delete --no-progress
         env:
           AWS_S3_BUCKET: ${{ secrets.AWS_S3_BUCKET }}
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          AWS_REGION: 'us-east-2'
-          SOURCE_DIR: 'config_dist'
+          AWS_DEFAULT_REGION: 'us-east-2'
