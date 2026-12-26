@@ -298,7 +298,7 @@ satellites:
             defaultScaling: fill
 
   - id: 2
-    name: Himawari-8
+    name: Himawari-9
     views:
       - id: 9
         name: Full Disk
@@ -332,50 +332,17 @@ satellites:
             dimensions: [4320, 4320]
             defaultScaling: fit
 
-  - id: 3
-    name: Meteosat-8
-    views:
-      - id: 10
-        name: Full Disk
-        imageSources:
-          - id: 40
-            url: https://imagery.spaceeye.app/meteosat-8/full-disk/thumbnail.jpg
-            estimatedSize: 104.8K
-            updateInterval: 900
-            dimensions: [464, 464]
-            isThumbnail: true
-            defaultScaling: fit
-
-          - id: 41
-            url: https://imagery.spaceeye.app/meteosat-8/full-disk/small.jpg
-            estimatedSize: 391.5K
-            updateInterval: 900
-            dimensions: [928, 928]
-            defaultScaling: fit
-
-          - id: 42
-            url: https://imagery.spaceeye.app/meteosat-8/full-disk/medium.jpg
-            estimatedSize: 1.4M
-            updateInterval: 900
-            dimensions: [1856, 1856]
-            defaultScaling: fit
-
-          - id: 43
-            url: https://imagery.spaceeye.app/meteosat-8/full-disk/large.jpg
-            estimatedSize: 5.4M
-            updateInterval: 900
-            dimensions: [3712, 3712]
-            defaultScaling: fit
-
+  # Meteosat-12 took over from Meteosat-11 over 0 degrees. The image URLs keep
+  # the old name: installed apps remember them
   - id: 4
-    name: Meteosat-11
+    name: Meteosat-12
     views:
       - id: 11
         name: Full Disk
         imageSources:
           - id: 44
             url: https://imagery.spaceeye.app/meteosat-11/full-disk/thumbnail.jpg
-            estimatedSize: 100.2K
+            estimatedSize: 39K
             updateInterval: 900
             dimensions: [464, 464]
             isThumbnail: true
@@ -383,24 +350,63 @@ satellites:
 
           - id: 45
             url: https://imagery.spaceeye.app/meteosat-11/full-disk/small.jpg
-            estimatedSize: 367.6K
+            estimatedSize: 138K
             updateInterval: 900
             dimensions: [928, 928]
             defaultScaling: fit
 
           - id: 46
             url: https://imagery.spaceeye.app/meteosat-11/full-disk/medium.jpg
-            estimatedSize: 1.3M
+            estimatedSize: 482K
             updateInterval: 900
             dimensions: [1856, 1856]
             defaultScaling: fit
 
           - id: 47
             url: https://imagery.spaceeye.app/meteosat-11/full-disk/large.jpg
-            estimatedSize: 4.8M
+            estimatedSize: 1.6M
             updateInterval: 900
             dimensions: [3712, 3712]
             defaultScaling: fit
+
+      - id: 13
+        name: Europe
+        imageSources:
+          - id: 52
+            url: https://imagery.spaceeye.app/meteosat-11/europe/thumbnail.jpg
+            estimatedSize: 24K
+            updateInterval: 900
+            dimensions: [480, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 53
+            url: https://imagery.spaceeye.app/meteosat-11/europe/1080p.jpg
+            estimatedSize: 282K
+            updateInterval: 900
+            dimensions: [1920, 1080]
+            defaultScaling: fill
+
+          - id: 54
+            url: https://imagery.spaceeye.app/meteosat-11/europe/2k.jpg
+            estimatedSize: 474K
+            updateInterval: 900
+            dimensions: [2560, 1440]
+            defaultScaling: fill
+
+          - id: 55
+            url: https://imagery.spaceeye.app/meteosat-11/europe/4k.jpg
+            estimatedSize: 927K
+            updateInterval: 900
+            dimensions: [3840, 2160]
+            defaultScaling: fill
+
+          - id: 56
+            url: https://imagery.spaceeye.app/meteosat-11/europe/5k.jpg
+            estimatedSize: 1.7M
+            updateInterval: 900
+            dimensions: [5120, 2880]
+            defaultScaling: fill
 
   - id: 5
     name: Meteosat-9
