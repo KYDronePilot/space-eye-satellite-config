@@ -332,6 +332,102 @@ satellites:
             dimensions: [4320, 4320]
             defaultScaling: fit
 
+      - id: 14
+        name: Australia
+        imageSources:
+          - id: 57
+            url: https://imagery.spaceeye.app/himawari/australia/thumbnail.jpg
+            estimatedSize: 25K
+            updateInterval: 1200
+            dimensions: [450, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 58
+            url: https://imagery.spaceeye.app/himawari/australia/2k.jpg
+            estimatedSize: 513K
+            updateInterval: 1200
+            dimensions: [2400, 1440]
+            defaultScaling: fill
+
+          - id: 59
+            url: https://imagery.spaceeye.app/himawari/australia/5k.jpg
+            estimatedSize: 1.7M
+            updateInterval: 1200
+            dimensions: [4800, 2880]
+            defaultScaling: fill
+
+          - id: 60
+            url: https://imagery.spaceeye.app/himawari/australia/8k.jpg
+            estimatedSize: 3.6M
+            updateInterval: 1200
+            dimensions: [7200, 4320]
+            defaultScaling: fill
+
+      - id: 15
+        name: East Asia
+        imageSources:
+          - id: 61
+            url: https://imagery.spaceeye.app/himawari/east-asia/thumbnail.jpg
+            estimatedSize: 24K
+            updateInterval: 1200
+            dimensions: [450, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 62
+            url: https://imagery.spaceeye.app/himawari/east-asia/2k.jpg
+            estimatedSize: 561K
+            updateInterval: 1200
+            dimensions: [2400, 1440]
+            defaultScaling: fill
+
+          - id: 63
+            url: https://imagery.spaceeye.app/himawari/east-asia/5k.jpg
+            estimatedSize: 1.9M
+            updateInterval: 1200
+            dimensions: [4800, 2880]
+            defaultScaling: fill
+
+          - id: 64
+            url: https://imagery.spaceeye.app/himawari/east-asia/8k.jpg
+            estimatedSize: 4.0M
+            updateInterval: 1200
+            dimensions: [7200, 4320]
+            defaultScaling: fill
+
+      - id: 16
+        name: Southeast Asia
+        imageSources:
+          - id: 65
+            url: https://imagery.spaceeye.app/himawari/southeast-asia/thumbnail.jpg
+            estimatedSize: 28K
+            updateInterval: 1200
+            dimensions: [450, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 66
+            url: https://imagery.spaceeye.app/himawari/southeast-asia/2k.jpg
+            estimatedSize: 646K
+            updateInterval: 1200
+            dimensions: [2400, 1440]
+            defaultScaling: fill
+
+          - id: 67
+            url: https://imagery.spaceeye.app/himawari/southeast-asia/5k.jpg
+            estimatedSize: 2.2M
+            updateInterval: 1200
+            dimensions: [4800, 2880]
+            defaultScaling: fill
+
+          - id: 68
+            url: https://imagery.spaceeye.app/himawari/southeast-asia/8k.jpg
+            estimatedSize: 4.8M
+            updateInterval: 1200
+            dimensions: [7200, 4320]
+            defaultScaling: fill
+
   # Meteosat-12 took over from Meteosat-11 over 0 degrees. The image URLs keep
   # the old name: installed apps remember them
   - id: 4
@@ -408,6 +504,70 @@ satellites:
             dimensions: [5120, 2880]
             defaultScaling: fill
 
+      - id: 17
+        name: Northern Africa
+        imageSources:
+          - id: 69
+            url: https://imagery.spaceeye.app/meteosat-11/northern-africa/thumbnail.jpg
+            estimatedSize: 21K
+            updateInterval: 900
+            dimensions: [450, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 70
+            url: https://imagery.spaceeye.app/meteosat-11/northern-africa/2k.jpg
+            estimatedSize: 431K
+            updateInterval: 900
+            dimensions: [2400, 1440]
+            defaultScaling: fill
+
+          - id: 71
+            url: https://imagery.spaceeye.app/meteosat-11/northern-africa/5k.jpg
+            estimatedSize: 1.4M
+            updateInterval: 900
+            dimensions: [4800, 2880]
+            defaultScaling: fill
+
+          - id: 72
+            url: https://imagery.spaceeye.app/meteosat-11/northern-africa/8k.jpg
+            estimatedSize: 2.9M
+            updateInterval: 900
+            dimensions: [7200, 4320]
+            defaultScaling: fill
+
+      - id: 18
+        name: Southern Africa
+        imageSources:
+          - id: 73
+            url: https://imagery.spaceeye.app/meteosat-11/southern-africa/thumbnail.jpg
+            estimatedSize: 28K
+            updateInterval: 900
+            dimensions: [450, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 74
+            url: https://imagery.spaceeye.app/meteosat-11/southern-africa/2k.jpg
+            estimatedSize: 583K
+            updateInterval: 900
+            dimensions: [2400, 1440]
+            defaultScaling: fill
+
+          - id: 75
+            url: https://imagery.spaceeye.app/meteosat-11/southern-africa/5k.jpg
+            estimatedSize: 1.9M
+            updateInterval: 900
+            dimensions: [4800, 2880]
+            defaultScaling: fill
+
+          - id: 76
+            url: https://imagery.spaceeye.app/meteosat-11/southern-africa/8k.jpg
+            estimatedSize: 3.9M
+            updateInterval: 900
+            dimensions: [7200, 4320]
+            defaultScaling: fill
+
   - id: 5
     name: Meteosat-9
     views:
@@ -442,3 +602,28 @@ satellites:
             updateInterval: 900
             dimensions: [3712, 3712]
             defaultScaling: fit
+
+      - id: 19
+        name: Middle East & South Asia
+        imageSources:
+          - id: 77
+            url: https://imagery.spaceeye.app/meteosat-9/middle-east-south-asia/thumbnail.jpg
+            estimatedSize: 23K
+            updateInterval: 900
+            dimensions: [480, 270]
+            isThumbnail: true
+            defaultScaling: fill
+
+          - id: 78
+            url: https://imagery.spaceeye.app/meteosat-9/middle-east-south-asia/1080p.jpg
+            estimatedSize: 265K
+            updateInterval: 900
+            dimensions: [1920, 1080]
+            defaultScaling: fill
+
+          - id: 79
+            url: https://imagery.spaceeye.app/meteosat-9/middle-east-south-asia/2k.jpg
+            estimatedSize: 456K
+            updateInterval: 900
+            dimensions: [2560, 1440]
+            defaultScaling: fill
